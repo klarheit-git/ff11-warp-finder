@@ -1,12 +1,23 @@
 [
     {
         "type": "waypoint",
-        "from": "wp_lower_jeuno_h7",
-        "to": "wp_western_adoulin_e8",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "lower_jeuno"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
         "cost": {
             "cp": 30
         },
         "time": 1,
+        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -16,12 +27,23 @@
     },
     {
         "type": "waypoint",
-        "from": "wp_western_adoulin_e8",
-        "to": "wp_lower_jeuno_h7",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "lower_jeuno"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
         "cost": {
             "cp": 30
         },
         "time": 1,
+        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -29,4 +51,1024 @@
             "Activated"
         ]
     },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 1
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 3
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "ceizak_battlegrounds"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "yahse_hunting_grounds"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "foret_de_hennetiel"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "morimar_basalt_fields"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "lower_jeuno"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "area",
+            "areas": [
+                "rala_waterways",
+                "cirdas_caverns"
+            ]
+        },
+        "cost": {
+            "cp": 300
+        },
+        "time": 1,
+        "conditions_jp": [
+            "謎の魔導器"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "area",
+            "areas": [
+                "southern_san_doria",
+                "bastok_mines",
+                "windurst_waters",
+                "selbina",
+                "mhaura",
+                "kazham",
+                "rabao",
+                "norg",
+                "tavnazian_safehold",
+                "aht_urhgan_whitegate",
+                "nashmau"
+            ]
+        },
+        "cost": {
+            "cp": 200
+        },
+        "time": 1,
+        "conditions_jp": [
+            "W.ルーン保有者のみ"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 1
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 3
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "ceizak_battlegrounds"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "yahse_hunting_grounds"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "foret_de_hennetiel"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "morimar_basalt_fields"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "lower_jeuno"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "area",
+            "areas": [
+                "rala_waterways",
+                "cirdas_caverns"
+            ]
+        },
+        "cost": {
+            "cp": 300
+        },
+        "time": 1,
+        "conditions_jp": [
+            "謎の魔導器"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "area",
+            "areas": [
+                "southern_san_doria",
+                "bastok_mines",
+                "windurst_waters",
+                "selbina",
+                "mhaura",
+                "kazham",
+                "rabao",
+                "norg",
+                "tavnazian_safehold",
+                "aht_urhgan_whitegate",
+                "nashmau"
+            ]
+        },
+        "cost": {
+            "cp": 200
+        },
+        "time": 1,
+        "conditions_jp": [
+            "W.ルーン保有者のみ"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "ceizak_battlegrounds"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "ceizak_battlegrounds"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "ceizak_battlegrounds"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "ceizak_battlegrounds"
+            ]
+        },
+        "cost": {
+            "cp": 5
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "yahse_hunting_grounds"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "yahse_hunting_grounds"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "yahse_hunting_grounds"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "yahse_hunting_grounds"
+            ]
+        },
+        "cost": {
+            "cp": 5
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "foret_de_hennetiel"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "foret_de_hennetiel"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "foret_de_hennetiel"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "foret_de_hennetiel"
+            ]
+        },
+        "cost": {
+            "cp": 5
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "morimar_basalt_fields"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "morimar_basalt_fields"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "morimar_basalt_fields"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "morimar_basalt_fields"
+            ]
+        },
+        "cost": {
+            "cp": 5
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "marjami_ravine"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "marjami_ravine"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "marjami_ravine"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "marjami_ravine"
+            ]
+        },
+        "cost": {
+            "cp": 5
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "yorcia_weald"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "yorcia_weald"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "yorcia_weald"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "yorcia_weald"
+            ]
+        },
+        "cost": {
+            "cp": 5
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "kamihr_drifts"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "kamihr_drifts"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "kamihr_drifts"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "kamihr_drifts"
+            ]
+        },
+        "cost": {
+            "cp": 5
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    }
 ]

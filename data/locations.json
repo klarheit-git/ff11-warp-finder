@@ -2446,6 +2446,66 @@
     "area": "western_adoulin"
   },
   {
+    "id": "wp_western_adoulin_i5",
+    "name_jp": "西アドゥリン アドゥリン港 ウェイポイント",
+    "name_en": "Western Adoulin Adoulin Port Waypoint",
+    "description": "アドゥリン港",
+    "contents": [],
+    "aliases": [],
+    "pos": "I-5",
+    "area": "western_adoulin"
+  },
+  {
+    "id": "wp_western_adoulin_j9",
+    "name_jp": "西アドゥリン INV.ワークス前 ウェイポイント",
+    "name_en": "Western Adoulin INV. Coalition Waypoint",
+    "description": "INV.ワークス前",
+    "contents": [],
+    "aliases": [],
+    "pos": "J-9",
+    "area": "western_adoulin"
+  },
+  {
+    "id": "wp_western_adoulin_l9",
+    "name_jp": "西アドゥリン ビッグブリッジ ウェイポイント",
+    "name_en": "Western Adoulin Big Bridge Waypoint",
+    "description": "ビッグブリッジ",
+    "contents": [],
+    "aliases": [],
+    "pos": "L-9",
+    "area": "western_adoulin"
+  },
+  {
+    "id": "wp_western_adoulin_h11",
+    "name_jp": "西アドゥリン レンタルハウス前 ウェイポイント",
+    "name_en": "Western Adoulin Rent-a-Room Waypoint",
+    "description": "レンタルハウス前",
+    "contents": [],
+    "aliases": [],
+    "pos": "H-11",
+    "area": "western_adoulin"
+  },
+  {
+    "id": "wp_western_adoulin_g10",
+    "name_jp": "西アドゥリン MUM.ワークス前 ウェイポイント",
+    "name_en": "Western Adoulin MUM. Coalition Waypoint",
+    "description": "MUM.ワークス前",
+    "contents": [],
+    "aliases": [],
+    "pos": "G-10",
+    "area": "western_adoulin"
+  },
+  {
+    "id": "wp_western_adoulin_f10",
+    "name_jp": "西アドゥリン 競売所 ウェイポイント",
+    "name_en": "Western Adoulin Auction House Waypoint",
+    "description": "競売所",
+    "contents": [],
+    "aliases": [],
+    "pos": "F-10",
+    "area": "western_adoulin"
+  },
+  {
     "id": "wp_eastern_adoulin_f8",
     "name_jp": "東アドゥリン PCK.ワークス前 ウェイポイント",
     "name_en": "Eastern Adoulin PCK. Coalition Waypoint",
