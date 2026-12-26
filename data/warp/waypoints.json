@@ -17,7 +17,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -43,7 +42,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -69,7 +67,6 @@
             "cp": 1
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -95,7 +92,6 @@
             "cp": 3
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -121,7 +117,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -147,7 +142,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -173,7 +167,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -199,7 +192,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -225,7 +217,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -251,7 +242,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -277,7 +267,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -303,7 +292,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -405,7 +393,6 @@
             "cp": 1
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -431,7 +418,6 @@
             "cp": 3
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -457,7 +443,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -483,7 +468,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -509,7 +493,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -535,7 +518,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -561,7 +543,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -587,7 +568,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -613,7 +593,6 @@
             "cp": 100
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -639,7 +618,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -741,7 +719,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -767,7 +744,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -793,7 +769,6 @@
             "cp": 5
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -819,7 +794,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -845,7 +819,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -871,7 +844,6 @@
             "cp": 5
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -897,7 +869,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -923,7 +894,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -949,7 +919,6 @@
             "cp": 5
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -975,7 +944,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1001,7 +969,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1027,7 +994,6 @@
             "cp": 5
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1053,7 +1019,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1079,7 +1044,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1105,7 +1069,6 @@
             "cp": 5
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1131,7 +1094,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1157,7 +1119,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1183,7 +1144,6 @@
             "cp": 5
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1209,7 +1169,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1235,7 +1194,6 @@
             "cp": 30
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
@@ -1261,7 +1219,6 @@
             "cp": 5
         },
         "time": 1,
-        "requires_destination_recorded": true,
         "conditions_jp": [
             "開通"
         ],
