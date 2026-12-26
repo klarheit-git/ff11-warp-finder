@@ -8,6 +8,7 @@ const lang = "jp";
 const fromAreaSelect = document.getElementById('from-area');
 const toAreaSelect = document.getElementById('to-area');
 const areaSearchInput = document.getElementById('area-search');
+const fromAreaSearchInput = document.getElementById('from-area-search');
 const summaryBox = document.getElementById('summary');
 const routeList = document.getElementById('route-list');
 
@@ -167,29 +168,54 @@ function populateDestinationSelect(sourceAreaId) {
         toAreaSelect.value = destinationIds[0];
     }
 }
-function populateSourceSelect(destinationAreaId) {
+function populateSourceSelect(destinationAreaId, query = '', selectedValue = fromAreaSelect.value) {
     const routes = routeIndexTo.get(destinationAreaId) || [];
+    const candidateAreaIds = new Set(routes.map((route) => route.areaId));
+    const sourceAreaIds = [...areasById.keys()].filter((areaId) => candidateAreaIds.has(areaId));
+    const normalizedQuery = query.trim().toLowerCase();
+    const matchedSourceAreaIds = sourceAreaIds.filter((areaId) => {
+        const area = areasById.get(areaId);
+        return area && `${area.name_jp} ${area.name_en}`.toLowerCase().includes(normalizedQuery);
+    });
 
     fromAreaSelect.innerHTML = '';
+    fromAreaSearchInput.disabled = sourceAreaIds.length === 0;
 
-    [...new Set(routes.map(r => r.areaId))]
-        .forEach(areaId => {
-            const area = areasById.get(areaId);
-            if (!area) return;
-
-            const option = document.createElement('option');
-            option.value = area.id;
-            option.textContent =
-                `${area.name_jp} (${area.name_en})`;
-
-            fromAreaSelect.appendChild(option);
-        });
-
-    if (routes.length === 0) {
+    if (matchedSourceAreaIds.length === 0) {
+        const option = document.createElement('option');
+        option.value = '';
+        option.textContent = sourceAreaIds.length === 0
+            ? '出発可能なエリアがありません'
+            : '一致する出発エリアがありません';
+        option.disabled = true;
+        fromAreaSelect.appendChild(option);
         fromAreaSelect.value = '';
         return;
     }
-    fromAreaSelect.value = routes[0].areaId;
+
+    matchedSourceAreaIds.forEach(areaId => {
+        const area = areasById.get(areaId);
+        if (!area) return;
+
+        const option = document.createElement('option');
+        option.value = area.id;
+        option.textContent =
+            `${area.name_jp} (${area.name_en})`;
+
+        fromAreaSelect.appendChild(option);
+    });
+
+    fromAreaSelect.value = matchedSourceAreaIds.includes(selectedValue)
+        ? selectedValue
+        : matchedSourceAreaIds[0];
+}
+
+function getSourceEmptyMessage(destinationAreaId) {
+    const hasSourceAreas = (routeIndexTo.get(destinationAreaId) || []).length > 0;
+    if (hasSourceAreas && fromAreaSearchInput.value.trim()) {
+        return '検索条件に一致する出発エリアがありません。';
+    }
+    return 'このエリアへ直接移動できるワープはありません。';
 }
 
 
@@ -209,7 +235,7 @@ function renderSummary(fromAreaId, toAreaId) {
     if (!fromArea) {
         summaryBox.innerHTML = `
             <h2>${toArea.name_jp}</h2>
-            <p>このエリアへ直接移動できるワープはありません。</p>
+            <p>${getSourceEmptyMessage(toArea.id)}</p>
         `;
         return;
     }
@@ -237,7 +263,7 @@ function renderRoutes(fromAreaId, toAreaId) {
         return;
     }
     if (!fromArea) {
-        routeList.innerHTML = '<div class="empty-state">このエリアへ直接移動できるワープはありません</div>';
+        routeList.innerHTML = `<div class="empty-state">${getSourceEmptyMessage(toArea.id)}</div>`;
         return;
     }
 
@@ -322,16 +348,26 @@ fromAreaSelect.addEventListener('change', () => {
 });
 
 toAreaSelect.addEventListener('change', () => {
-    populateSourceSelect(toAreaSelect.value);
+    fromAreaSearchInput.value = '';
+    populateSourceSelect(toAreaSelect.value, '', '');
     renderSummary(fromAreaSelect.value, toAreaSelect.value);
     renderRoutes(fromAreaSelect.value, toAreaSelect.value);
 });
 
 const handleAreaSearch = () => {
     const query = areaSearchInput.value;
+    const previousDestinationId = toAreaSelect.value;
 
     populateAreaSelect(toAreaSelect, toAreaSelect.value, query);
-    populateSourceSelect(toAreaSelect.value);
+    const destinationChanged = toAreaSelect.value !== previousDestinationId;
+    if (destinationChanged) {
+        fromAreaSearchInput.value = '';
+    }
+    populateSourceSelect(
+        toAreaSelect.value,
+        fromAreaSearchInput.value,
+        destinationChanged ? '' : fromAreaSelect.value
+    );
     renderSummary(fromAreaSelect.value, toAreaSelect.value);
     renderRoutes(fromAreaSelect.value, toAreaSelect.value);
 };
@@ -340,6 +376,15 @@ areaSearchInput.addEventListener('input', handleAreaSearch);
 // Firefox fires the `search` event when the clear (✕) button is used —
 // listen for it so clearing the field updates the results there as well.
 areaSearchInput.addEventListener('search', handleAreaSearch);
+
+const handleSourceAreaSearch = () => {
+    populateSourceSelect(toAreaSelect.value, fromAreaSearchInput.value);
+    renderSummary(fromAreaSelect.value, toAreaSelect.value);
+    renderRoutes(fromAreaSelect.value, toAreaSelect.value);
+};
+
+fromAreaSearchInput.addEventListener('input', handleSourceAreaSearch);
+fromAreaSearchInput.addEventListener('search', handleSourceAreaSearch);
 
 loadData().catch((error) => {
     summaryBox.innerHTML = '<p>データの読み込みに失敗しました。</p>';

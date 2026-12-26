@@ -21,18 +21,18 @@
         </header>
 
         <section class="controls" aria-label="エリア選択">
-            <label class="control-card search-card">
-                <span>検索</span>
+            <div class="control-card">
+                <label for="area-search">到着エリアを検索</label>
                 <input id="area-search" type="search" placeholder="到着エリア名で検索" />
-            </label>
-            <label class="control-card">
-                <span>到着エリア</span>
+                <label for="to-area">到着エリア</label>
                 <select id="to-area"></select>
-            </label>
-            <label class="control-card">
-                <span>出発エリア</span>
+            </div>
+            <div class="control-card">
+                <label for="from-area-search">出発候補を絞り込み</label>
+                <input id="from-area-search" type="search" placeholder="エリア名を入力" disabled />
+                <label for="from-area">出発エリア</label>
                 <select id="from-area"></select>
-            </label>
+            </div>
         </section>
 
         <section id="summary" class="summary-card" aria-live="polite"></section>

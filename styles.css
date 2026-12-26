@@ -53,7 +53,7 @@ body {
 
 .controls {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
     margin-bottom: 20px;
 }
@@ -74,7 +74,7 @@ body {
     gap: 8px;
 }
 
-.control-card span {
+.control-card label {
     font-weight: 600;
 }
 
@@ -93,8 +93,9 @@ input[type="search"]::placeholder {
     color: var(--muted);
 }
 
-.search-card {
-    justify-content: center;
+input[type="search"]:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
 }
 
 .summary-card {
@@ -160,5 +161,9 @@ input[type="search"]::placeholder {
 @media (max-width: 640px) {
     .app-shell {
         padding: 24px 14px 56px;
+    }
+
+    .controls {
+        grid-template-columns: 1fr;
     }
 }
