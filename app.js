@@ -2,7 +2,8 @@ const serviceLabels = {
     homepoint: 'ホームポイント',
     survival_guide: 'サバイバルガイド',
     wanted: 'ウォンテッド',
-    waypoint: 'ウェイポイント'
+    waypoint: 'ウェイポイント',
+    proto_waypoint: 'プロトウェイポイント'
 };
 const lang = "jp";
 
@@ -25,20 +26,28 @@ function formatAreaLabel(area) {
     return `${area.name_jp} / ${area.name_en}`;
 }
 
-function buildRouteIndex(direction = 'to', waypointEntries = []) {
+function buildRouteIndex(direction = 'to', waypointEntries = [], protoWaypointEntries = []) {
     const index = new Map();
     const waypointLocationsByArea = new Map();
+    const protoWaypointLocationsByArea = new Map();
+    const protoDestinationLocationsByArea = new Map();
 
-    locations.forEach((location) => {
-        if (!location.id.startsWith('wp_')) {
-            return;
-        }
+    const indexLocationsByArea = (locationMap, idPrefix) => {
+        locations.forEach((location) => {
+            if (!location.id.startsWith(idPrefix)) {
+                return;
+            }
 
-        if (!waypointLocationsByArea.has(location.area)) {
-            waypointLocationsByArea.set(location.area, []);
-        }
-        waypointLocationsByArea.get(location.area).push(location);
-    });
+            if (!locationMap.has(location.area)) {
+                locationMap.set(location.area, []);
+            }
+            locationMap.get(location.area).push(location);
+        });
+    };
+
+    indexLocationsByArea(waypointLocationsByArea, 'wp_');
+    indexLocationsByArea(protoWaypointLocationsByArea, 'proto_waypoint_');
+    indexLocationsByArea(protoDestinationLocationsByArea, 'proto_destination_');
 
     const registerRouteEntry = (service, sourceArea, destinationArea, warp, location) => {
         const key = direction === 'from' ? sourceArea.id : destinationArea.id;
@@ -131,6 +140,36 @@ function buildRouteIndex(direction = 'to', waypointEntries = []) {
 
                 entryLocations.forEach((location) => {
                     registerRouteEntry('waypoint', sourceArea, destinationArea, warp, location);
+                });
+            });
+        });
+    });
+    protoWaypointEntries.forEach((warp) => {
+        if (warp.from?.kind !== 'proto_waypoint') {
+            return;
+        }
+
+        const sourceAreas = (warp.from.areas || [])
+            .map((areaId) => areasById.get(areaId))
+            .filter((area) => area && protoWaypointLocationsByArea.has(area.id));
+        const destinationAreas = (warp.to?.areas || [])
+            .map((areaId) => areasById.get(areaId))
+            .filter(Boolean);
+        const destinationLocationMap = warp.to?.kind === 'proto_waypoint'
+            ? protoWaypointLocationsByArea
+            : warp.to?.kind === 'proto_destination'
+                ? protoDestinationLocationsByArea
+                : null;
+
+        if (!destinationLocationMap) {
+            return;
+        }
+
+        sourceAreas.forEach((sourceArea) => {
+            destinationAreas.forEach((destinationArea) => {
+                const destinationLocations = destinationLocationMap.get(destinationArea.id) || [];
+                destinationLocations.forEach((location) => {
+                    registerRouteEntry('proto_waypoint', sourceArea, destinationArea, warp, location);
                 });
             });
         });
@@ -317,10 +356,10 @@ function renderRoutes(fromAreaId, toAreaId) {
         .map((route) => {
             const entries = route.entries
                 .map((entry) => {
-                    const isWaypoint = route.service === 'waypoint';
+                    const usesCp = route.service === 'waypoint' || route.service === 'proto_waypoint';
                     const costParts = Object.entries(entry.cost || {})
                         // .map(([key, value]) => `${key}: ${value}`) // 行き先によって値段変わる計算までやる意義が薄いから、保留
-                        .map(([key, value]) => isWaypoint ? `${value} ${key.toUpperCase()}` : `${key}`)
+                        .map(([key, value]) => usesCp ? `${value} ${key.toUpperCase()}` : `${key}`)
                         .join(', ');
                     const locationDetails = [
                         entry.description,
@@ -330,9 +369,9 @@ function renderRoutes(fromAreaId, toAreaId) {
                     return `
             <li>
               <strong>${entry.label}</strong><br />
-                <!-- pos: &lt;${entry.pos}&gt; / コスト: ${costParts || 'なし'} / 時間: ${entry.time}分 / 条件: ${conditionText} -->
-                ${isWaypoint
-                            ? `${locationDetails ? `${locationDetails} / ` : ''}コスト: ${costParts || 'なし'} / 時間: ${entry.time}分 / 条件: ${conditionText}`
+                <!-- pos: &lt;${entry.pos}&gt; / コスト: ${costParts || 'なし'} / 条件: ${conditionText} -->
+                ${usesCp
+                            ? `${locationDetails ? `${locationDetails} / ` : ''}コスト: ${costParts || 'なし'} / 条件: ${conditionText}`
                             : `${entry.description || ''} / pos: &lt;${entry.pos}&gt; / コスト: ${costParts || 'なし'} / 条件: ${conditionText}`}
             </li>
           `;
@@ -354,13 +393,14 @@ function renderRoutes(fromAreaId, toAreaId) {
 }
 
 async function loadData() {
-    const [areaResponse, locationResponse, homepointResponse, survivalGuideResponse, wantedResponse, waypointResponse] = await Promise.all([
+    const [areaResponse, locationResponse, homepointResponse, survivalGuideResponse, wantedResponse, waypointResponse, protoWaypointResponse] = await Promise.all([
         fetch('./data/area.json'),
         fetch('./data/locations.json'),
         fetch('./data/warp/homepoints.json'),
         fetch('./data/warp/survival-guides.json'),
         fetch('./data/warp/wanted.json'),
-        fetch('./data/warp/waypoints.json')
+        fetch('./data/warp/waypoints.json'),
+        fetch('./data/warp/proto-waypoints.json')
     ]);
 
     areas = await areaResponse.json();
@@ -369,14 +409,15 @@ async function loadData() {
     const survivalGuides = await survivalGuideResponse.json();
     const wantedWarps = await wantedResponse.json();
     const waypoints = await waypointResponse.json();
+    const protoWaypoints = await protoWaypointResponse.json();
 
     areasById = new Map(areas.map((area) => [area.id, area]));
     locationsById = new Map(locations.map((location) => [location.id, location]));
     window.homepoints = homepoints;
     window.survivalGuides = survivalGuides;
     window.wantedWarps = wantedWarps;
-    routeIndexFrom = buildRouteIndex('from', waypoints);
-    routeIndexTo = buildRouteIndex('to', waypoints);
+    routeIndexFrom = buildRouteIndex('from', waypoints, protoWaypoints);
+    routeIndexTo = buildRouteIndex('to', waypoints, protoWaypoints);
 
     // populateAreaSelect(fromAreaSelect, areas[0]?.id);
     // populateDestinationSelect(fromAreaSelect.value);
