@@ -1,7 +1,8 @@
 const serviceLabels = {
     homepoint: 'ホームポイント',
     survival_guide: 'サバイバルガイド',
-    wanted: 'ウォンテッド'
+    wanted: 'ウォンテッド',
+    waypoint: 'ウェイポイント'
 };
 const lang = "jp";
 
@@ -24,8 +25,20 @@ function formatAreaLabel(area) {
     return `${area.name_jp} / ${area.name_en}`;
 }
 
-function buildRouteIndex(direction = 'to') {
+function buildRouteIndex(direction = 'to', waypointEntries = []) {
     const index = new Map();
+    const waypointLocationsByArea = new Map();
+
+    locations.forEach((location) => {
+        if (!location.id.startsWith('wp_')) {
+            return;
+        }
+
+        if (!waypointLocationsByArea.has(location.area)) {
+            waypointLocationsByArea.set(location.area, []);
+        }
+        waypointLocationsByArea.get(location.area).push(location);
+    });
 
     const registerRouteEntry = (service, sourceArea, destinationArea, warp, location) => {
         const key = direction === 'from' ? sourceArea.id : destinationArea.id;
@@ -99,6 +112,29 @@ function buildRouteIndex(direction = 'to') {
     register('homepoint', window.homepoints || []);
     register('survival_guide', window.survivalGuides || []);
     (window.wantedWarps || []).forEach(registerWanted);
+    waypointEntries.forEach((warp) => {
+        const sourceAreas = (warp.from?.areas || [])
+            .map((areaId) => areasById.get(areaId))
+            .filter(Boolean);
+        const destinationAreas = (warp.to?.areas || [])
+            .map((areaId) => areasById.get(areaId))
+            .filter(Boolean);
+
+        sourceAreas.forEach((sourceArea) => {
+            destinationAreas.forEach((destinationArea) => {
+                const destinationLocations = warp.to?.kind === 'waypoint'
+                    ? waypointLocationsByArea.get(destinationArea.id) || []
+                    : [];
+                const entryLocations = destinationLocations.length > 0
+                    ? destinationLocations
+                    : [{ name_jp: 'ウェイポイント' }];
+
+                entryLocations.forEach((location) => {
+                    registerRouteEntry('waypoint', sourceArea, destinationArea, warp, location);
+                });
+            });
+        });
+    });
 
     // ソート。なんかしたかったらここでやる。
     // index.forEach((routes) => {
@@ -281,16 +317,23 @@ function renderRoutes(fromAreaId, toAreaId) {
         .map((route) => {
             const entries = route.entries
                 .map((entry) => {
+                    const isWaypoint = route.service === 'waypoint';
                     const costParts = Object.entries(entry.cost || {})
                         // .map(([key, value]) => `${key}: ${value}`) // 行き先によって値段変わる計算までやる意義が薄いから、保留
-                        .map(([key, value]) => `${key}`)
+                        .map(([key, value]) => isWaypoint ? `${value} ${key.toUpperCase()}` : `${key}`)
                         .join(', ');
+                    const locationDetails = [
+                        entry.description,
+                        entry.pos ? `pos: &lt;${entry.pos}&gt;` : ''
+                    ].filter(Boolean).join(' / ');
                     const conditionText = entry.conditions.length > 0 ? entry.conditions.join(', ') : '条件なし';
                     return `
             <li>
               <strong>${entry.label}</strong><br />
                 <!-- pos: &lt;${entry.pos}&gt; / コスト: ${costParts || 'なし'} / 時間: ${entry.time}分 / 条件: ${conditionText} -->
-                ${entry.description || ''} / pos: &lt;${entry.pos}&gt; / コスト: ${costParts || 'なし'} / 条件: ${conditionText}
+                ${isWaypoint
+                            ? `${locationDetails ? `${locationDetails} / ` : ''}コスト: ${costParts || 'なし'} / 時間: ${entry.time}分 / 条件: ${conditionText}`
+                            : `${entry.description || ''} / pos: &lt;${entry.pos}&gt; / コスト: ${costParts || 'なし'} / 条件: ${conditionText}`}
             </li>
           `;
                 })
@@ -311,12 +354,13 @@ function renderRoutes(fromAreaId, toAreaId) {
 }
 
 async function loadData() {
-    const [areaResponse, locationResponse, homepointResponse, survivalGuideResponse, wantedResponse] = await Promise.all([
+    const [areaResponse, locationResponse, homepointResponse, survivalGuideResponse, wantedResponse, waypointResponse] = await Promise.all([
         fetch('./data/area.json'),
         fetch('./data/locations.json'),
         fetch('./data/warp/homepoints.json'),
         fetch('./data/warp/survival-guides.json'),
-        fetch('./data/warp/wanted.json')
+        fetch('./data/warp/wanted.json'),
+        fetch('./data/warp/waypoints.json')
     ]);
 
     areas = await areaResponse.json();
@@ -324,14 +368,15 @@ async function loadData() {
     const homepoints = await homepointResponse.json();
     const survivalGuides = await survivalGuideResponse.json();
     const wantedWarps = await wantedResponse.json();
+    const waypoints = await waypointResponse.json();
 
     areasById = new Map(areas.map((area) => [area.id, area]));
     locationsById = new Map(locations.map((location) => [location.id, location]));
     window.homepoints = homepoints;
     window.survivalGuides = survivalGuides;
     window.wantedWarps = wantedWarps;
-    routeIndexFrom = buildRouteIndex('from');
-    routeIndexTo = buildRouteIndex('to');
+    routeIndexFrom = buildRouteIndex('from', waypoints);
+    routeIndexTo = buildRouteIndex('to', waypoints);
 
     // populateAreaSelect(fromAreaSelect, areas[0]?.id);
     // populateDestinationSelect(fromAreaSelect.value);

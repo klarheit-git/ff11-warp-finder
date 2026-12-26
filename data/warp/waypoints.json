@@ -218,6 +218,84 @@
         "to": {
             "kind": "waypoint",
             "areas": [
+                "marjami_ravine"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "yorcia_weald"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "kamihr_drifts"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
                 "lower_jeuno"
             ]
         },
@@ -267,17 +345,14 @@
         "to": {
             "kind": "area",
             "areas": [
-                "southern_san_doria",
-                "bastok_mines",
-                "windurst_waters",
+                "northern_san_doria",
+                "bastok_markets",
+                "windurst_woods",
                 "selbina",
                 "mhaura",
                 "kazham",
                 "rabao",
-                "norg",
-                "tavnazian_safehold",
-                "aht_urhgan_whitegate",
-                "nashmau"
+                "norg"
             ]
         },
         "cost": {
@@ -285,7 +360,31 @@
         },
         "time": 1,
         "conditions_jp": [
-            "W.ルーン保有者のみ"
+            "W.ルーン保有者＆進行条件"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "western_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "area",
+            "areas": [
+                "tavnazian_safehold",
+                "wajaom_woodlands",
+                "caedarva_mire"
+            ]
+        },
+        "cost": {
+            "cp": 200
+        },
+        "time": 1,
+        "conditions_jp": [
+            "W.ルーン保有者＆進行条件"
         ]
     },
     {
@@ -455,6 +554,84 @@
         "to": {
             "kind": "waypoint",
             "areas": [
+                "marjami_ravine"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "yorcia_weald"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
+                "kamihr_drifts"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "requires_destination_recorded": true,
+        "conditions_jp": [
+            "開通"
+        ],
+        "conditions_en": [
+            "Activated"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "waypoint",
+            "areas": [
                 "lower_jeuno"
             ]
         },
@@ -504,17 +681,14 @@
         "to": {
             "kind": "area",
             "areas": [
-                "southern_san_doria",
-                "bastok_mines",
-                "windurst_waters",
+                "northern_san_doria",
+                "bastok_markets",
+                "windurst_woods",
                 "selbina",
                 "mhaura",
                 "kazham",
                 "rabao",
-                "norg",
-                "tavnazian_safehold",
-                "aht_urhgan_whitegate",
-                "nashmau"
+                "norg"
             ]
         },
         "cost": {
@@ -522,7 +696,31 @@
         },
         "time": 1,
         "conditions_jp": [
-            "W.ルーン保有者のみ"
+            "W.ルーン保有者＆進行条件"
+        ]
+    },
+    {
+        "type": "waypoint",
+        "from": {
+            "kind": "waypoint",
+            "areas": [
+                "eastern_adoulin"
+            ]
+        },
+        "to": {
+            "kind": "area",
+            "areas": [
+                "tavnazian_safehold",
+                "wajaom_woodlands",
+                "caedarva_mire"
+            ]
+        },
+        "cost": {
+            "cp": 200
+        },
+        "time": 1,
+        "conditions_jp": [
+            "W.ルーン保有者＆進行条件"
         ]
     },
     {
