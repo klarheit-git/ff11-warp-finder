@@ -1,0 +1,173 @@
+[
+    {
+        "type": "proto_waypoint",
+        "from": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "rulude_gardens"
+            ]
+        },
+        "to": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "selbina",
+                "mhaura",
+                "rabao",
+                "norg"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "conditions_jp": [
+            "開通"
+        ]
+    },
+    {
+        "type": "proto_waypoint",
+        "from": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "selbina"
+            ]
+        },
+        "to": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "rulude_gardens",
+                "mhaura",
+                "rabao",
+                "norg"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "conditions_jp": [
+            "開通"
+        ]
+    },
+    {
+        "type": "proto_waypoint",
+        "from": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "mhaura"
+            ]
+        },
+        "to": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "rulude_gardens",
+                "selbina",
+                "rabao",
+                "norg"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "conditions_jp": [
+            "開通"
+        ]
+    },
+    {
+        "type": "proto_waypoint",
+        "from": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "rabao"
+            ]
+        },
+        "to": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "rulude_gardens",
+                "selbina",
+                "mhaura",
+                "norg"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "conditions_jp": [
+            "開通"
+        ]
+    },
+    {
+        "type": "proto_waypoint",
+        "from": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "norg"
+            ]
+        },
+        "to": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "rulude_gardens",
+                "selbina",
+                "mhaura",
+                "rabao"
+            ]
+        },
+        "cost": {
+            "cp": 30
+        },
+        "time": 1,
+        "conditions_jp": [
+            "開通"
+        ]
+    },
+    {
+        "type": "proto_waypoint",
+        "from": {
+            "kind": "proto_waypoint",
+            "areas": [
+                "rulude_gardens",
+                "selbina",
+                "mhaura",
+                "rabao",
+                "norg"
+            ]
+        },
+        "to": {
+            "kind": "proto_destination",
+            "areas": [
+                "west_ronfaure",
+                "north_gustaberg",
+                "west_sarutabaruta",
+                "la_theine_plateau",
+                "konschtat_highlands",
+                "tahrongi_canyon",
+                "jugner_forest",
+                "pashhow_marshlands",
+                "meriphataud_mountains",
+                "attohwa_chasm",
+                "uleguerand_range",
+                "davoi",
+                "beadeaux",
+                "castle_oztroja",
+                "quicksand_caves",
+                "sea_serpent_grotto",
+                "temple_of_uggalepih",
+                "the_boyahda_tree",
+                "oldton_movalpolos",
+                "riverne_site_b01",
+                "castle_zvahl_keep"
+            ]
+        },
+        "cost": {
+            "cp": 100
+        },
+        "time": 1,
+        "conditions_jp": [
+            "開通"
+        ]
+    }
+]

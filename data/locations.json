@@ -3608,5 +3608,265 @@
     "aliases": [],
     "pos": "H-10",
     "area": "aydeewa_subterrane"
+  },
+  {
+    "id": "proto_waypoint_rulude_gardens",
+    "name_jp": "ル・ルデの庭 Proto-Waypoint",
+    "name_en": "Ru'Lude Gardens Proto-Waypoint",
+    "description": "",
+    "contents": [],
+    "aliases": [],
+    "pos": "G-9",
+    "area": "rulude_gardens"
+  },
+  {
+    "id": "proto_waypoint_selbina",
+    "name_jp": "セルビナ Proto-Waypoint",
+    "name_en": "Selbina Proto-Waypoint",
+    "description": "",
+    "contents": [],
+    "aliases": [],
+    "pos": "G-10",
+    "area": "selbina"
+  },
+  {
+    "id": "proto_waypoint_mhaura",
+    "name_jp": "マウラ Proto-Waypoint",
+    "name_en": "Mhaura Proto-Waypoint",
+    "description": "",
+    "contents": [],
+    "aliases": [],
+    "pos": "I-8",
+    "area": "mhaura"
+  },
+  {
+    "id": "proto_waypoint_rabao",
+    "name_jp": "ラバオ Proto-Waypoint",
+    "name_en": "Rabao Proto-Waypoint",
+    "description": "",
+    "contents": [],
+    "aliases": [],
+    "pos": "G-8",
+    "area": "rabao"
+  },
+  {
+    "id": "proto_waypoint_norg",
+    "name_jp": "ノーグ Proto-Waypoint",
+    "name_en": "Norg Proto-Waypoint",
+    "description": "",
+    "contents": [],
+    "aliases": [],
+    "pos": "G-7",
+    "area": "norg"
+  },
+  {
+    "id": "proto_destination_west_ronfaure",
+    "name_jp": "西ロンフォール Geomagnetic Fount",
+    "name_en": "West Ronfaure Geomagnetic Fount",
+    "description": "ボストーニュ監獄：MAP[2]からの出口",
+    "contents": [],
+    "aliases": [],
+    "pos": "E-8",
+    "area": "west_ronfaure"
+  },
+  {
+    "id": "proto_destination_north_gustaberg",
+    "name_jp": "北グスタベルグ Geomagnetic Fount",
+    "name_en": "North Gustaberg Geomagnetic Fount",
+    "description": "ダングルフの涸れ谷を越えた先",
+    "contents": [],
+    "aliases": [],
+    "pos": "D-8",
+    "area": "north_gustaberg"
+  },
+  {
+    "id": "proto_destination_west_sarutabaruta",
+    "name_jp": "西サルタバルタ Geomagnetic Fount",
+    "name_en": "West Sarutabaruta Geomagnetic Fount",
+    "description": "アマリリスの塔（外ホルトト遺跡：MAP[1]）入口。転送時は屋根の上に出る",
+    "contents": [],
+    "aliases": [],
+    "pos": "F-4?",
+    "area": "west_sarutabaruta"
+  },
+  {
+    "id": "proto_destination_la_theine_plateau",
+    "name_jp": "ラテーヌ高原 Geomagnetic Fount",
+    "name_en": "La Theine Plateau Geomagnetic Fount",
+    "description": "オルデール鍾乳洞：MAP[2]からの出口",
+    "contents": [],
+    "aliases": [],
+    "pos": "H-10",
+    "area": "la_theine_plateau"
+  },
+  {
+    "id": "proto_destination_konschtat_highlands",
+    "name_jp": "コンシュタット高地 Geomagnetic Fount",
+    "name_en": "Konschtat Highlands Geomagnetic Fount",
+    "description": "クリスタルラインの真上（Geomagnetic Fountの少し横）",
+    "contents": [],
+    "aliases": [],
+    "pos": "L-5",
+    "area": "konschtat_highlands"
+  },
+  {
+    "id": "proto_destination_tahrongi_canyon",
+    "name_jp": "タロンギ大峡谷 Geomagnetic Fount",
+    "name_en": "Tahrongi Canyon Geomagnetic Fount",
+    "description": "Geomagnetic Fountの岩の上",
+    "contents": [],
+    "aliases": [],
+    "pos": "I-9",
+    "area": "tahrongi_canyon"
+  },
+  {
+    "id": "proto_destination_jugner_forest",
+    "name_jp": "ジャグナー森林 Geomagnetic Fount",
+    "name_en": "Jugner Forest Geomagnetic Fount",
+    "description": "龍王ランペールの墓を抜けた先。King Arthro湖畔",
+    "contents": [],
+    "aliases": [],
+    "pos": "G-5",
+    "area": "jugner_forest"
+  },
+  {
+    "id": "proto_destination_pashhow_marshlands",
+    "name_jp": "パシュハウ沼 Geomagnetic Fount",
+    "name_en": "Pashhow Marshlands Geomagnetic Fount",
+    "description": "バリスタのヘラルドから東側の池付近。禁断の口へのアクセスが良好",
+    "contents": [],
+    "aliases": [],
+    "pos": "I-7",
+    "area": "pashhow_marshlands"
+  },
+  {
+    "id": "proto_destination_meriphataud_mountains",
+    "name_jp": "メリファト山地 Geomagnetic Fount",
+    "name_en": "Meriphataud Mountains Geomagnetic Fount",
+    "description": "亀裂より北側のクリスタルラインの真下。転送時はサボテンの上に出現する",
+    "contents": [],
+    "aliases": [],
+    "pos": "G-8?",
+    "area": "meriphataud_mountains"
+  },
+  {
+    "id": "proto_destination_attohwa_chasm",
+    "name_jp": "アットワ地溝 Geomagnetic Fount",
+    "name_en": "Attohwa Chasm Geomagnetic Fount",
+    "description": "パラダモの丘頂上",
+    "contents": [],
+    "aliases": [],
+    "pos": "J-8",
+    "area": "attohwa_chasm"
+  },
+  {
+    "id": "proto_destination_uleguerand_range",
+    "name_jp": "ウルガラン山脈 Geomagnetic Fount",
+    "name_en": "Uleguerand Range Geomagnetic Fount",
+    "description": "山頂：氷壁奥の洞窟（熊爪嶽「唇亡びて」の入口）。転送時はBFエリア境界に出る。入るときは晴れ限定だが、一方通行の別ルートで氷壁の外側に出られるため、出る時は天気不問",
+    "contents": [],
+    "aliases": [],
+    "pos": "H-7?",
+    "area": "uleguerand_range"
+  },
+  {
+    "id": "proto_destination_davoi",
+    "name_jp": "ダボイ Geomagnetic Fount",
+    "name_en": "Davoi Geomagnetic Fount",
+    "description": "入ってすぐの広場から西へ延びる通路。転送時には橋梁構造物の上に出現する",
+    "contents": [],
+    "aliases": [],
+    "pos": "I-8?",
+    "area": "davoi"
+  },
+  {
+    "id": "proto_destination_beadeaux",
+    "name_jp": "ベドー Geomagnetic Fount",
+    "name_en": "Beadeaux Geomagnetic Fount",
+    "description": "MAP[2]（地下マップ）。The Muteの後ろ",
+    "contents": [],
+    "aliases": [],
+    "pos": "G-7",
+    "area": "beadeaux"
+  },
+  {
+    "id": "proto_destination_castle_oztroja",
+    "name_jp": "オズトロヤ城 Geomagnetic Fount",
+    "name_en": "Castle Oztroja Geomagnetic Fount",
+    "description": "MAP[2]（メリファト山地隣接マップ）。正面の小祭壇の広場から回り込んだ側。転送時は小祭壇前の出入り口側に出る",
+    "contents": [],
+    "aliases": [],
+    "pos": "G-8?",
+    "area": "castle_oztroja"
+  },
+  {
+    "id": "proto_destination_quicksand_caves",
+    "name_jp": "流砂洞 Geomagnetic Fount",
+    "name_en": "Quicksand Caves Geomagnetic Fount",
+    "description": "MAP[4]（西アルテパ砂漠(D-12)から入ったマップ）。宣託の間に繋がる洞窟に落ちるギリギリの場所（落下注意）。転送時は穴の南側の縁に配置されるため、こちらも落下注意",
+    "contents": [],
+    "aliases": [],
+    "pos": "F-7?",
+    "area": "quicksand_caves"
+  },
+  {
+    "id": "proto_destination_sea_serpent_grotto",
+    "name_jp": "海蛇の岩窟 Geomagnetic Fount",
+    "name_en": "Sea Serpent Grotto Geomagnetic Fount",
+    "description": "MAP[3]。ミスリル貨扉奥",
+    "contents": [],
+    "aliases": [],
+    "pos": "J-5",
+    "area": "sea_serpent_grotto"
+  },
+  {
+    "id": "proto_destination_temple_of_uggalepih",
+    "name_jp": "ウガレピ寺院 Geomagnetic Fount",
+    "name_en": "Temple of Uggalepih Geomagnetic Fount",
+    "description": "MAP[2]（絵筆扉のマップ）。H-8の隠し扉の中",
+    "contents": [],
+    "aliases": [],
+    "pos": "H-8",
+    "area": "temple_of_uggalepih"
+  },
+  {
+    "id": "proto_destination_the_boyahda_tree",
+    "name_jp": "ボヤーダ樹 Geomagnetic Fount",
+    "name_en": "The Boyahda Tree Geomagnetic Fount",
+    "description": "MAP[1]。転送時はマンドラゴラの家（？）の上に出る",
+    "contents": [],
+    "aliases": [],
+    "pos": "D-4?",
+    "area": "the_boyahda_tree"
+  },
+  {
+    "id": "proto_destination_oldton_movalpolos",
+    "name_jp": "ムバルポロス旧市街 Geomagnetic Fount",
+    "name_en": "Oldton Movalpolos Geomagnetic Fount",
+    "description": "南側の跳ね橋の高台",
+    "contents": [],
+    "aliases": [],
+    "pos": "K-11",
+    "area": "oldton_movalpolos"
+  },
+  {
+    "id": "proto_destination_riverne_site_b01",
+    "name_jp": "リヴェーヌ岩塊群サイトB01 Geomagnetic Fount",
+    "name_en": "Riverne - Site #B01 Geomagnetic Fount",
+    "description": "MAP[2]。南西端の石碑後ろ。開通には鱗2枚が必要",
+    "contents": [],
+    "aliases": [],
+    "pos": "C-10",
+    "area": "riverne_site_b01"
+  },
+  {
+    "id": "proto_destination_castle_zvahl_keep",
+    "name_jp": "ズヴァール城内郭 Geomagnetic Fount",
+    "name_en": "Castle Zvahl Keep Geomagnetic Fount",
+    "description": "MAP[1]（内郭に入ってすぐのマップ）の広場側。転送時は梁の上に出る",
+    "contents": [],
+    "aliases": [],
+    "pos": "H-8?",
+    "area": "castle_zvahl_keep"
   }
 ]
